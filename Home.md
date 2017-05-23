@@ -1,0 +1,32 @@
+ESQUEMA ROL
+
+{"rol":"nombre_rol",
+ "permisos" : [{"collection":"personas",
+		"read":bool,
+		"insert":bool,
+		"update":bool,
+		"delete":bool,
+		"estado":bool},
+
+		{"collection":"celulares",
+		"read":bool,
+		"insert":bool,
+		"update":bool,
+		"delete":bool,
+		"estado":bool},
+]};
+
+ESQUEMA USER:
+
+user
+
+{"_Id":1,"usuario":"juanperez1","contraseña":"x123","rol":administrador,"estado":true}
+
+Marcos ver Update
+Lucas Middleware (cuando logea guardamos los roles)
+Pablo Crear usuarios
+Nahuel Crear Roles
+Peco Modificar usuario
+José modificar roles
+Mariano Listar usuario filtrar estado
+Joa Listar roles 
