@@ -13,7 +13,7 @@ ESQUEMA ROL
 		"insert":bool,
 		"update":bool,
 		"delete":bool,
-		"estado":bool},
+		"active":bool},
 ]};
 
 ESQUEMA USER:
