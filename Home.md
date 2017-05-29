@@ -1,7 +1,7 @@
 ESQUEMA ROL
 
 {"rol":"nombre_rol",
- "permisos" : [{"collection":"personas",
+ "collections" : [{"collection":"personas",
 		"find":bool,
                 "list":bool,
 		"insert":bool,
