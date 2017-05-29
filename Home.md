@@ -1,13 +1,13 @@
 ESQUEMA ROL
 
-{"rol":"nombre_rol",
+{"rol":"nombre_rol","activo":bool,
  "collections" : [{"collection":"personas",
 		"find":bool,
                 "list":bool,
 		"insert":bool,
 		"update":bool,
 		"delete":bool,
-		"estado":bool},
+		},
 
 		{"collection":"celulares",
 		"find":bool,
@@ -15,7 +15,7 @@ ESQUEMA ROL
 		"insert":bool,
 		"update":bool,
 		"delete":bool,
-		"active":bool},
+		},
 ]};
 
 ESQUEMA USER:
