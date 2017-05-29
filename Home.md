@@ -10,7 +10,8 @@ ESQUEMA ROL
 		"estado":bool},
 
 		{"collection":"celulares",
-		"read":bool,
+		"find":bool,
+                "list":bool,
 		"insert":bool,
 		"update":bool,
 		"delete":bool,
